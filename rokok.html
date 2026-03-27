@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahaya Rokok - Less Smoke Bring Good's</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="rokok.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <span class="logo-top">less smoke</span>
+                <span class="logo-bottom">bring good's</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="vape.html" class="nav-link">Vape</a></li>
+                <li><a href="reward.html" class="nav-link">Reward</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-hero container">
+        <div class="page-hero-content">
+            <div class="badge">
+                <i class="fas fa-lungs"></i>
+                EDUKASI BAHAYA ROKOK
+            </div>
+            <h1 class="hero-title">Bahaya <span class="highlight">Rokok</span> untuk Tubuh</h1>
+            <p class="description">Rokok mengandung ribuan zat berbahaya yang merusak organ vital dan meningkatkan risiko penyakit serius dalam jangka pendek maupun panjang.</p>
+        </div>
+        <div class="page-hero-image">
+            <img src="foto/foto-rokok.png" alt="Ilustrasi bahaya rokok" loading="lazy">
+        </div>
+    </header>
+
+    <section class="education page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Dampak Utama Rokok</h2>
+                <p>Pahami risiko yang terjadi pada organ tubuh paling vital.</p>
+            </div>
+            <div class="page-grid">
+                <article class="edu-card">
+                    <div class="edu-icon red"><i class="fas fa-lungs"></i></div>
+                    <h3>Dampak Pada Paru-paru</h3>
+                    <ul class="page-list">
+                        <li>Memicu bronkitis kronis dan emfisema.</li>
+                        <li>Meningkatkan risiko kanker paru.</li>
+                        <li>Menurunkan kapasitas oksigen tubuh.</li>
+                    </ul>
+                </article>
+
+                <article class="edu-card">
+                    <div class="edu-icon orange"><i class="fas fa-heartbeat"></i></div>
+                    <h3>Dampak Pada Jantung</h3>
+                    <ul class="page-list">
+                        <li>Menyempitkan pembuluh darah.</li>
+                        <li>Meningkatkan risiko serangan jantung dan stroke.</li>
+                        <li>Menaikkan tekanan darah dan denyut nadi.</li>
+                    </ul>
+                </article>
+
+                <article class="edu-card">
+                    <div class="edu-icon purple"><i class="fas fa-brain"></i></div>
+                    <h3>Dampak Pada Otak</h3>
+                    <ul class="page-list">
+                        <li>Nikotin memicu ketergantungan kuat.</li>
+                        <li>Menurunkan konsentrasi dan memori jangka panjang.</li>
+                        <li>Meningkatkan risiko gangguan kecemasan.</li>
+                    </ul>
+                </article>
+
+                <article class="edu-card">
+                    <div class="edu-icon teal"><i class="fas fa-baby"></i></div>
+                    <h3>Bahaya Bagi Ibu Hamil</h3>
+                    <ul class="page-list">
+                        <li>Meningkatkan risiko keguguran dan kelahiran prematur.</li>
+                        <li>Mengganggu pertumbuhan janin.</li>
+                        <li>Meningkatkan risiko bayi berat lahir rendah.</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta container page-cta">
+        <div class="reward-box">
+            <div class="reward-icon"><i class="fas fa-book-open"></i></div>
+            <h3>Lanjutkan Edukasi</h3>
+            <p>Setelah memahami bahaya rokok, lanjutkan baca materi vape untuk membuka reward.</p>
+            <a href="vape.html" class="btn-primary">Lanjutkan ke Halaman Vape <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-wrapper">
+            <div class="footer-left">
+                <span class="logo-bottom">bring good's</span>
+                <p>Edukasi kesehatan berbasis data riset Indonesia</p>
+            </div>
+            <div class="footer-right">
+                <p>(c) 2026 less smoke bring good's</p>
+                <p class="quitline"><i class="fas fa-phone"></i> Quitline: 119 ext 500</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            const key = "read_rokok_complete";
+            let marked = false;
+
+            const markAsRead = () => {
+                if (marked) return;
+                const nearBottom = window.innerHeight + window.scrollY >= document.body.offsetHeight - 120;
+                if (nearBottom) {
+                    localStorage.setItem(key, "true");
+                    marked = true;
+                    window.removeEventListener("scroll", markAsRead);
+                }
+            };
+
+            window.addEventListener("scroll", markAsRead, { passive: true });
+            markAsRead();
+        })();
+    </script>
+</body>
+</html>

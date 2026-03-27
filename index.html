@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Less Smoke, Bring Good's - Solusi Sehat</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-logo">
+            <span class="logo-top">less smoke</span>
+            <span class="logo-bottom">bring good's</span>
+        </div>
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+    </div>
+
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+        <div class="mobile-menu">
+            <div class="mobile-menu-header">
+                <div class="logo">
+                    <span class="logo-top">less smoke</span>
+                    <span class="logo-bottom">bring good's</span>
+                </div>
+                <button class="close-menu" id="closeMenu">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="#home" class="mobile-nav-link active">🏠 Beranda</a></li>
+                <li><a href="#materi" class="mobile-nav-link">📚 Materi Edukasi</a></li>
+                <li><a href="#fakta" class="mobile-nav-link">📊 Fakta & Data</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <span class="logo-top">less smoke</span>
+                <span class="logo-bottom">bring good's</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Beranda</a></li>
+                <li><a href="#materi" class="nav-link">Materi</a></li>
+                <li><a href="#fakta" class="nav-link">Fakta</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero container">
+        <div class="hero-content">
+            <div class="badge">
+                <i class="fas fa-exclamation-triangle"></i>
+                DARURAT KESEHATAN NASIONAL
+            </div>
+            <h1 class="hero-title">
+                Less Smoke,<br><span class="highlight">Bring Good's</span>
+            </h1>
+            <p class="subtitle">untuk Hidupmu</p>
+            <p class="description">
+                Indonesia memiliki 60+ juta perokok aktif. Mari lindungi generasi masa depan dari bahaya rokok dan ancaman narkotika dalam vape.
+            </p>
+            <div class="hero-buttons">
+                <a href="#bahaya-rokok" class="btn-primary">
+                    <span>Pelajari Bahayanya</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="foto/foto-home.png" alt="Healthy Life" loading="lazy">
+            <div class="image-overlay"></div>
+        </div>
+    </header>
+
+    <div class="modal" id="vapeModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-bolt"></i> ⚡ Bahaya Vape Tersembunyi</h3>
+                <button class="close-modal" id="closeVapeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="warning-box">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <strong>Lonjakan 340% narkotika dalam vape!</strong>
+                </div>
+                <p>BNN melaporkan peningkatan drastis penyelundupan narkoba melalui cairan vape yang menargetkan anak muda.</p>
+                <ul class="modal-list">
+                    <li>✅ Nikotin dosis tinggi → Ketergantungan permanen</li>
+                    <li>✅ Narkotika sintetis → Kerusakan otak permanen</li>
+                    <li>✅ Logam berat → Kanker paru-paru</li>
+                </ul>
+                <div class="modal-action">
+                    <a href="vape.html" class="btn-primary small">Pelajari Lebih Lanjut</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="welcomeModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-gift"></i> Dapatkan Reward Spesial!</h3>
+                <button class="close-modal" id="closeWelcomeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" style="text-align: center;">
+                <div class="warning-box" style="background: #eff6ff; border-color: #bfdbfe; color: #1e3a8a; display: inline-flex; margin-bottom: 15px; text-align: left;">
+                    <i class="fas fa-info-circle"></i>
+                    <strong>Pemberitahuan Edukasi</strong>
+                </div>
+                <p>Baca seluruh informasi edukasi di website ini sampai selesai, lalu klaim <strong>reward spesial</strong> dari kasir.</p>
+                <div class="modal-action" style="margin-top: 24px; display: flex; justify-content: center;">
+                    <button class="btn-primary" id="startReadingBtn">
+                        <span>Mulai Membaca</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="fakta" class="statistics">
+        <div class="container">
+            <div class="section-header">
+                <h2>Fakta Mengejutkan di Indonesia</h2>
+                <p>Data resmi dari Kemenkes RI, BPOM, dan BNN</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card" data-count="60">
+                    <div class="stat-icon">👤</div>
+                    <h3><span class="counter">0</span><span class="suffix">+ Juta</span></h3>
+                    <p class="stat-label">Perokok Aktif</p>
+                    <p class="stat-desc">Peringkat ke-3 konsumen tembakau terbesar di dunia</p>
+                </div>
+                <div class="stat-card" data-count="225">
+                    <div class="stat-icon">💀</div>
+                    <h3><span class="counter">0</span><span class="suffix"> Ribu</span></h3>
+                    <p class="stat-label">Kematian/Tahun</p>
+                    <p class="stat-desc">Akibat penyakit komplikasi rokok & tembakau</p>
+                </div>
+                <div class="stat-card" data-count="6.6">
+                    <div class="stat-icon">⚡</div>
+                    <h3><span class="counter">0</span><span class="suffix"> Juta</span></h3>
+                    <p class="stat-label">Pengguna Vape</p>
+                    <p class="stat-desc">Meningkat pesat 300% dalam 5 tahun terakhir</p>
+                </div>
+                <div class="stat-card" data-count="340">
+                    <div class="stat-icon">🛡️</div>
+                    <h3><span class="counter">0</span><span class="suffix">%</span></h3>
+                    <p class="stat-label">Narkoba via Vape</p>
+                    <p class="stat-desc">Lonjakan kasus narkotika (BNN RI)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="materi" class="education">
+        <div class="container">
+            <div class="section-header">
+                <h2>Jelajahi Materi Edukasi</h2>
+                <p>Klik untuk mempelajari setiap topik secara mendalam</p>
+            </div>
+            <div class="edu-grid">
+                <div class="edu-card" id="bahaya-rokok">
+                    <div class="edu-icon red"><i class="fas fa-lungs"></i></div>
+                    <h3>Bahaya Rokok</h3>
+                    <p>Dampak merokok pada paru-paru, jantung, otak, dan kehamilan</p>
+                    <a href="rokok.html" class="edu-link"><span>Pelajari</span> <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="edu-card border-purple important">
+                    <span class="tag-important"><i class="fas fa-exclamation-triangle"></i> PENTING</span>
+                    <div class="edu-icon purple"><i class="fas fa-bolt"></i></div>
+                    <h3>Vape & Narkotika</h3>
+                    <p>Bahaya zat narkotika tersembunyi dalam cairan vape</p>
+                    <a href="vape.html" class="edu-link"><span>Baca Detail</span> <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reward" class="final-cta container">
+        <div class="quiz-box">
+            <div class="reward-box">
+                <div class="reward-icon"><i class="fas fa-gift"></i></div>
+                <h3>Sudah Baca Semua?</h3>
+                <p id="rewardStatusText">Baca materi Rokok dan Vape sampai bawah untuk membuka reward.</p>
+                <a href="reward.html" class="btn-reward-large reward-hidden" id="rewardBtn">🚀 GET REWARD SEKARANG</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-wrapper">
+            <div class="footer-left">
+                <span class="logo-bottom">bring good's</span>
+                <p>Edukasi kesehatan berbasis data riset Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

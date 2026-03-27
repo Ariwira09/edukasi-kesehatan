@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahaya Vape - Less Smoke Bring Good's</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="vape.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <span class="logo-top">less smoke</span>
+                <span class="logo-bottom">bring good's</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="rokok.html" class="nav-link">Rokok</a></li>
+                <li><a href="reward.html" class="nav-link">Reward</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-hero container">
+        <div class="page-hero-content">
+            <div class="badge">
+                <i class="fas fa-bolt"></i>
+                EDUKASI BAHAYA VAPE
+            </div>
+            <h1 class="hero-title">Vape Bukan <span class="highlight">Alternatif Aman</span></h1>
+            <p class="description">Cairan vape bisa mengandung nikotin dosis tinggi, bahan kimia beracun, dan risiko penyalahgunaan zat berbahaya yang merusak paru, jantung, dan otak.</p>
+        </div>
+        <div class="page-hero-image vape-cover">
+            <i class="fas fa-smoking fa-5x"></i>
+        </div>
+    </header>
+
+    <section class="education page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ancaman Utama Pada Vape</h2>
+                <p>Kenali efek yang sering tidak terlihat pada awal penggunaan.</p>
+            </div>
+            <div class="page-grid">
+                <article class="edu-card">
+                    <div class="edu-icon orange"><i class="fas fa-vial"></i></div>
+                    <h3>Nikotin Dosis Tinggi</h3>
+                    <ul class="page-list">
+                        <li>Meningkatkan ketergantungan lebih cepat.</li>
+                        <li>Mengganggu perkembangan otak remaja.</li>
+                        <li>Memicu gangguan tidur dan fokus.</li>
+                    </ul>
+                </article>
+
+                <article class="edu-card">
+                    <div class="edu-icon red"><i class="fas fa-triangle-exclamation"></i></div>
+                    <h3>Narkotika Sintetis</h3>
+                    <ul class="page-list">
+                        <li>Berisiko memicu halusinasi dan perilaku impulsif.</li>
+                        <li>Dapat menyebabkan gangguan saraf permanen.</li>
+                        <li>Menjadi jalur penyalahgunaan zat tersembunyi.</li>
+                    </ul>
+                </article>
+
+                <article class="edu-card">
+                    <div class="edu-icon purple"><i class="fas fa-lungs"></i></div>
+                    <h3>Risiko EVALI</h3>
+                    <ul class="page-list">
+                        <li>Cedera paru akut terkait penggunaan rokok elektronik.</li>
+                        <li>Gejala sesak napas, nyeri dada, demam, dan batuk berat.</li>
+                        <li>Dapat membutuhkan perawatan rumah sakit.</li>
+                    </ul>
+                </article>
+
+                <article class="edu-card">
+                    <div class="edu-icon teal"><i class="fas fa-chart-line"></i></div>
+                    <h3>Lonjakan Kasus</h3>
+                    <ul class="page-list">
+                        <li>Peningkatan kasus penyalahgunaan lewat vape.</li>
+                        <li>Target utama sering berada pada kelompok usia muda.</li>
+                        <li>Edukasi dini penting untuk pencegahan.</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta container page-cta">
+        <div class="reward-box">
+            <div class="reward-icon"><i class="fas fa-gift"></i></div>
+            <h3>Reward Pembaca</h3>
+            <p id="rewardStatusVape">Baca materi Rokok dan Vape sampai bawah untuk membuka reward.</p>
+            <a href="reward.html" class="btn-reward-large reward-hidden" id="rewardBtnVape">GET REWARD SEKARANG</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-wrapper">
+            <div class="footer-left">
+                <span class="logo-bottom">bring good's</span>
+                <p>Edukasi kesehatan berbasis data riset Indonesia</p>
+            </div>
+            <div class="footer-right">
+                <p>(c) 2026 less smoke bring good's</p>
+                <p class="quitline"><i class="fas fa-phone"></i> Quitline: 119 ext 500</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            const rokokKey = "read_rokok_complete";
+            const vapeKey = "read_vape_complete";
+            let marked = false;
+
+            const updateRewardUI = () => {
+                const rewardBtn = document.getElementById("rewardBtnVape");
+                const rewardStatus = document.getElementById("rewardStatusVape");
+                if (!rewardBtn || !rewardStatus) return;
+
+                const readRokok = localStorage.getItem(rokokKey) === "true";
+                const readVape = localStorage.getItem(vapeKey) === "true";
+
+                if (readRokok && readVape) {
+                    rewardBtn.classList.remove("reward-hidden");
+                    rewardStatus.textContent = "Semua materi selesai dibaca. Reward sudah terbuka.";
+                } else {
+                    const missingPages = [];
+                    if (!readRokok) missingPages.push("Rokok");
+                    if (!readVape) missingPages.push("Vape");
+                    rewardBtn.classList.add("reward-hidden");
+                    rewardStatus.textContent = "Selesaikan bacaan: " + missingPages.join(" dan ") + " (scroll sampai bawah) untuk membuka reward.";
+                }
+            };
+
+            const markAsRead = () => {
+                if (marked) return;
+                const nearBottom = window.innerHeight + window.scrollY >= document.body.offsetHeight - 120;
+                if (nearBottom) {
+                    localStorage.setItem(vapeKey, "true");
+                    marked = true;
+                    window.removeEventListener("scroll", markAsRead);
+                    updateRewardUI();
+                }
+            };
+
+            window.addEventListener("scroll", markAsRead, { passive: true });
+            markAsRead();
+            updateRewardUI();
+        })();
+    </script>
+</body>
+</html>
